@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Линейный связный список</title>
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Линейный связный список</h1>
+            <p class="description">
+                Линейный связный список — это структура данных, состоящая из узлов, каждый из которых содержит данные и ссылку на следующий узел. 
+                Это приложение позволяет визуализировать и взаимодействовать с такой структурой.
+            </p>
+        </header>
+        
+        <div class="app-container">
+            <div class="controls">
+                <h2>Управление списком</h2>
+                
+                <div class="form-group">
+                    <label for="valueInput">Значение:</label>
+                    <input type="text" id="valueInput" placeholder="Введите значение">
+                </div>
+                
+                <div class="form-group">
+                    <button id="addToHead" class="success">Добавить в начало</button>
+                    <button id="addToTail" class="success">Добавить в конец</button>
+                </div>
+                
+                <div class="form-group">
+                    <button id="removeFromHead" class="danger">Удалить из начала</button>
+                    <button id="removeFromTail" class="danger">Удалить из конца</button>
+                </div>
+                
+                <div class="form-group">
+                    <button id="searchValue" class="success">Найти значение</button>
+                    <button id="clearList" class="danger">Очистить список</button>
+                </div>
+                
+                <div class="operations">
+                    <h3>Информация о списке</h3>
+                    <div class="status" id="status">Список пуст</div>
+                </div>
+            </div>
+            
+            <div class="visualization">
+                <h2>Визуализация списка</h2>
+                <div class="list-display" id="listDisplay">
+                    <div class="null-node">NULL</div>
+                </div>
+            </div>
+        </div>
+        
+        
+    </div>
+
+    <script src="app.js">
+ 
+    </script>
+</body>
+</html>
